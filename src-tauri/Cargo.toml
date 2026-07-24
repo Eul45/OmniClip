@@ -1,0 +1,38 @@
+[package]
+name = "omniclip"
+version = "0.1.5"
+description = "Persistent Windows clipboard history with tray access, search, preview, and restore."
+authors = ["Eyuel Engida"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "omniclip_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+argon2 = "0.5.3"
+arboard = "3.6.1"
+base64 = "0.22.1"
+chrono = { version = "0.4.44", default-features = false, features = ["clock"] }
+image = { version = "0.25.9", default-features = false, features = ["png", "bmp"] }
+rand_core = { version = "0.6.4", features = ["getrandom"] }
+rusqlite = { version = "0.38.0", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows = { version = "0.61.3", features = ["ApplicationModel", "ApplicationModel_Activation", "ApplicationModel_DataTransfer", "Foundation", "Storage_Streams", "Win32_System_DataExchange", "Win32_System_WinRT", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+tauri-plugin-dialog = "2"
+
+[target.'cfg(any(target_os = "macos", target_os = "windows", target_os = "linux"))'.dependencies]
+tauri-plugin-autostart = "2"

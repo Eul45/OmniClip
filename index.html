@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmniClip</title>
+    <script>
+      try {
+        const savedTheme = window.localStorage.getItem("omniclip.themeMode");
+        const savedPreset = window.localStorage.getItem("omniclip.themePreset");
+        document.documentElement.dataset.theme =
+          savedTheme === "dark" ? "dark" : "light";
+        if (savedPreset) {
+          document.documentElement.dataset.preset = savedPreset;
+        }
+      } catch {}
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
