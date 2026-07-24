@@ -1,8 +1,3 @@
-/* ============================================================
-   OmniClip — Rebuilt with Windows 11 Fluent Design System
-   WinUI 3 / Mica + Acrylic aesthetic
-   ============================================================ */
-
 /* ── Fluent Design Tokens (Win Slate / Default — Mica/transparent) ── */
 :root {
     color: #1a1a1a;
@@ -280,12 +275,10 @@
 
 /* ── Aurora (Dark) ── */
 :root[data-preset="aurora"][data-theme="dark"] {
-    --page-bg: radial-gradient(
-        circle at top left,
-        #192646 0%,
-        #111926 60%,
-        #0e1424 100%
-    );
+    --page-bg: radial-gradient(circle at top left,
+            #192646 0%,
+            #111926 60%,
+            #0e1424 100%);
     --window-border: #2c3f6a;
     --panel-border: #33507c;
     --panel-bg: rgba(18, 28, 52, 0.96);
@@ -369,12 +362,10 @@
 
 /* ── Ember (Dark) ── */
 :root[data-preset="ember"][data-theme="dark"] {
-    --page-bg: radial-gradient(
-        circle at top left,
-        #3a2720 0%,
-        #1e1512 68%,
-        #170f0c 100%
-    );
+    --page-bg: radial-gradient(circle at top left,
+            #3a2720 0%,
+            #1e1512 68%,
+            #170f0c 100%);
     --window-border: #543e38;
     --panel-border: #684e44;
     --panel-bg: rgba(32, 22, 18, 0.96);
@@ -542,12 +533,10 @@
 
 /* ── Solar Sand (Dark) ── */
 :root[data-preset="solar-sand"][data-theme="dark"] {
-    --page-bg: radial-gradient(
-        circle at top left,
-        #3e3118 0%,
-        #201b0e 72%,
-        #16110a 100%
-    );
+    --page-bg: radial-gradient(circle at top left,
+            #3e3118 0%,
+            #201b0e 72%,
+            #16110a 100%);
     --window-border: #5a482a;
     --panel-border: #705a36;
     --panel-bg: rgba(30, 24, 14, 0.96);
@@ -869,40 +858,32 @@ button {
 }
 
 .error-banner {
-    background: color-mix(
-        in srgb,
-        var(--danger-bg) 84%,
-        rgba(255, 255, 255, 0.86)
-    );
+    background: color-mix(in srgb,
+            var(--danger-bg) 84%,
+            rgba(255, 255, 255, 0.86));
     border-color: var(--danger-border);
     color: #7a1c1c;
 }
 
 .success-banner {
-    background: color-mix(
-        in srgb,
-        var(--success-bg) 82%,
-        rgba(255, 255, 255, 0.88)
-    );
+    background: color-mix(in srgb,
+            var(--success-bg) 82%,
+            rgba(255, 255, 255, 0.88));
     border-color: var(--success-border);
     color: #1a5c1a;
 }
 
 :root[data-theme="dark"] .error-banner {
-    background: color-mix(
-        in srgb,
-        var(--danger-bg) 74%,
-        rgba(20, 20, 20, 0.92)
-    );
+    background: color-mix(in srgb,
+            var(--danger-bg) 74%,
+            rgba(20, 20, 20, 0.92));
     color: #ffcccc;
 }
 
 :root[data-theme="dark"] .success-banner {
-    background: color-mix(
-        in srgb,
-        var(--success-bg) 74%,
-        rgba(18, 18, 18, 0.92)
-    );
+    background: color-mix(in srgb,
+            var(--success-bg) 74%,
+            rgba(18, 18, 18, 0.92));
     color: #ccf0cc;
 }
 
@@ -935,7 +916,7 @@ button {
     background: transparent;
 }
 
-.stat-card + .stat-card {
+.stat-card+.stat-card {
     border-left: 1px solid var(--panel-border);
 }
 
@@ -1706,11 +1687,11 @@ button {
     word-break: break-word;
 }
 
-.rich-text-preview-body > :first-child {
+.rich-text-preview-body> :first-child {
     margin-top: 0;
 }
 
-.rich-text-preview-body > :last-child {
+.rich-text-preview-body> :last-child {
     margin-bottom: 0;
 }
 
@@ -1925,7 +1906,7 @@ button {
     box-shadow: none;
 }
 
-.settings-card + .settings-card {
+.settings-card+.settings-card {
     border-top: 1px solid var(--panel-border);
 }
 
@@ -1937,7 +1918,7 @@ button {
     box-shadow: none;
 }
 
-.about-card + .about-card {
+.about-card+.about-card {
     border-top: 1px solid var(--panel-border);
 }
 
@@ -2063,8 +2044,8 @@ button {
     background: linear-gradient(90deg, var(--danger-bg) 0%, transparent 50%);
 }
 
-.danger-card + .settings-card,
-.settings-card + .danger-card {
+.danger-card+.settings-card,
+.settings-card+.danger-card {
     border-top-color: var(--danger-border);
 }
 
@@ -2165,21 +2146,17 @@ button {
     gap: 7px;
     padding: 10px;
     border: 1px solid var(--preview-border);
-    background: linear-gradient(
-        180deg,
-        var(--preview-panel),
-        var(--preview-shell)
-    );
+    background: linear-gradient(180deg,
+            var(--preview-panel),
+            var(--preview-shell));
     border-radius: var(--surface-radius);
     color: var(--preview-text);
 }
 
 .theme-preview-mini.light {
-    background: linear-gradient(
-        180deg,
-        var(--preview-shell),
-        var(--preview-panel)
-    );
+    background: linear-gradient(180deg,
+            var(--preview-shell),
+            var(--preview-panel));
 }
 
 .theme-preview-mode {
@@ -2583,6 +2560,7 @@ button {
 
 /* ── Responsive ── */
 @media (max-width: 880px) {
+
     .toolbar-panel,
     .stats-grid,
     .workspace,
